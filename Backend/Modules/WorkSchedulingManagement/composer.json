@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/workschedulingmanagement",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\WorkSchedulingManagement\\": "app/",
+            "Modules\\WorkSchedulingManagement\\Database\\Factories\\": "database/factories/",
+            "Modules\\WorkSchedulingManagement\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\WorkSchedulingManagement\\Tests\\": "tests/"
+        }
+    }
+}

@@ -1,0 +1,92 @@
+/*  SIDEBAR (DESKTOP) */
+
+/* Sidebar container */
+.sidebar {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(180deg, #ac1754, #e53888, #f37199);
+  color: white;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0 20px 20px 0;
+  margin: 0px;
+}
+
+/* Sidebar logo text */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* Remove default Vuetify white background from menu */
+.menu-list {
+  background: transparent !important;
+}
+
+/* Sidebar list items styling */
+.menu-list .v-list-item {
+  border-radius: 12px;
+  margin-bottom: 10px;
+  color: rgb(255, 255, 255) !important;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* Menu item text size */
+.menu-list .v-list-item .v-list-item-title {
+  font-size: 16px;
+}
+
+/* Menu icons color */
+.menu-list .v-icon {
+  color: white !important;
+}
+
+/* Hover effect for menu items */
+.menu-list .v-list-item:hover {
+  background: rgba(253, 253, 253, 0.18);
+  transform: translateX(5px);
+}
+
+/* Active menu item */
+.menu-list .v-list-item--active {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/*MOBILE SIDEBAR / DRAWER  */
+
+/* Mobile sidebar container */
+.mobile-sidebar {
+  background: linear-gradient(180deg, #ac1754, #e53888, #f37199) !important;
+  color: white;
+  padding: 20px;
+}
+
+/* Menu toggle button color */
+.menu-btn {
+  color: #ac1754 !important;
+}
+
+/* Light version of sidebar */
+.sidebar_l {
+  background: linear-gradient(180deg, #fbe4ec 0%, #fefefe 100%);
+}
+
+/* Sub menu indentation */
+.menu-list .v-list-group__items .v-list-item {
+  padding-left: 35px !important;
+  font-size: 14px;
+}
+
+//sub manu item hover effect
+.menu-list .v-list-group__items .v-list-item:hover {
+  background: rgba(253, 253, 253, 0.18);
+  transform: translateX(5px);
+}
+
+//sub manu item active
+.menu-list .v-list-group__items .v-list-item--active {
+  background: rgba(255, 255, 255, 0.25);
+}

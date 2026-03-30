@@ -1,0 +1,11 @@
+{
+    "name": "WorkSchedulingManagement",
+    "alias": "workschedulingmanagement",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\WorkSchedulingManagement\\app\\Providers\\WorkSchedulingManagementServiceProvider"
+    ],
+    "files": []
+}

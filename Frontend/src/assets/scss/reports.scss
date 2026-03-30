@@ -1,0 +1,64 @@
+// This file contains styles for the reports section of the admin dashboard, including filters and buttons.
+
+//give me sort comment for this code
+
+// Filters and buttons card
+.filters-buttons-card {
+  background: linear-gradient(135deg, #ac1754, #e53888);
+  border-radius: 14px;
+  padding: 10px;
+  box-shadow: 0 6px 20px rgba(172, 23, 84, 0.08);
+
+  // Layout for filters and buttons
+  .v-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center; 
+    background-color: #ffffff; // vertical center
+  }
+
+  // Filter inputs
+  .filter-input {
+    background: #fefefe;
+    border-radius: 8px;
+    min-width: 100px;      
+    flex: 1;
+    margin-right: 10px;
+    margin-bottom: 0px;
+    margin-bottom: 0px;  
+       // small space between inputs
+
+    ::v-deep(.v-field__control) {
+      background: #c35353;
+      border-radius: 8px;
+    }
+  }
+
+  // Add button styling
+  .v-btn.add_button {
+    height: 38px;          
+    min-width: 130px;
+    font-weight: 600;
+    background: #fff;
+    color: #ac1754;
+    text-transform: capitalize;
+    margin-left: 6px;      
+    box-shadow: 0 6px 18px rgba(172, 23, 84, 0.3);
+    transition: 0.25s;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(172, 23, 84, 0.3);
+      color: white;
+      background: linear-gradient(135deg, #ac1754, #e53888);
+    }
+  }
+
+  // Align the export button to the right
+  .v-col.md-4 {
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: center !important;
+    
+  }
+}

@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/servicesmanagement",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\ServicesManagement\\": "app/",
+            "Modules\\ServicesManagement\\Database\\Factories\\": "database/factories/",
+            "Modules\\ServicesManagement\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\ServicesManagement\\Tests\\": "tests/"
+        }
+    }
+}

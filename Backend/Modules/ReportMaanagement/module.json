@@ -1,0 +1,11 @@
+{
+    "name": "ReportMaanagement",
+    "alias": "reportmaanagement",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\ReportMaanagement\\app\\Providers\\ReportMaanagementServiceProvider"
+    ],
+    "files": []
+}

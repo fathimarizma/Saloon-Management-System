@@ -1,0 +1,80 @@
+$primary: #ac1754;
+$secondary: #e53888;
+
+// Page container  layout
+.page-container {
+  padding: 20px;
+  background: linear-gradient(180deg, #fbe4ec 0%, #fefefe 100%);
+  min-height: 100vh;
+}
+
+// Page title style
+.page-title {
+  font-size: 26px;
+  margin: 20px 0 20px 15px;
+  color: $primary;
+  font-weight: bold;
+  font-family: "Prata", serif;
+}
+
+// Form card style
+.form-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+// Submit button style
+.submit-button {
+  background: linear-gradient(135deg, $primary, $secondary);
+  color: white;
+  border-radius: 12px;
+  height: 45px;
+  font-weight: 600;
+  width: 100%;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(172, 23, 84, 0.4);
+  }
+}
+
+// Web view helper
+.webview {
+  @media screen and (max-width: 600px) {
+    display: none;
+  }
+  @media screen and (min-width: 600px) and (max-width: 1024px) {
+    display: none;
+  }
+  @media screen and (min-width: 1366px) {
+    display: block;
+  }
+}
+
+// Mobile view helper
+.mobileview {
+  @media (min-width: 480px) {
+    display: none;
+  }
+  @media (max-width: 768px) {
+    display: block;
+  }
+  @media (min-width: 768px) and (max-width: 1024px) {
+    display: block;
+  }
+}
+
+// Tablet view helper
+.tabletview {
+  @media (min-width: 768px) and (max-width: 1024px) {
+    display: block;
+  }
+  @media (min-width: 1024px) {
+    display: none;
+  }
+}

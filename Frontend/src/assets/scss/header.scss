@@ -1,0 +1,84 @@
+/* HEADER BAR */
+
+/* Header bar container */
+.header-bar {
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* System title text with gradient effect */
+.system-title {
+  font-size: 20px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #ac1754, #e53888);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 1px;
+}
+
+/* Salon icon styling */
+.salon-icon {
+  width: 42px;
+  height: 42px;
+  padding: 6px;
+  border-radius: 50%;
+  color: white;
+  background: linear-gradient(135deg, #ac1754, #e53888);
+  box-shadow: 0 4px 10px rgba(172, 23, 84, 0.3);
+}
+
+/* User section container */
+.user-section {
+  gap: 10px;
+}
+
+/* User name text */
+.name_text_user {
+  color: rgb(255, 0, 234);
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* User role badge */
+.role_text {
+  color: rgb(129, 126, 122);
+  font-size: 13px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background-color: rgb(214, 250, 250);
+  display: inline-block;
+}
+
+/* Logo icon */
+.logo-icon {
+  margin: 5px 8px;
+  width: 50px;
+  height: 50px;
+  color: rgb(255, 0, 234);
+}
+
+/* Profile menu button */
+.profile_menu {
+  background: linear-gradient(135deg, #ac1754, #e53888) !important;
+  color: white !important;
+  width: 42px !important;
+  height: 42px !important;
+  min-width: 42px !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  transition: 0.25s ease;
+}
+
+.profile_menu:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(172, 23, 84, 0.4);
+}
+
+/* Profile menu icon inside button */
+.profile_menu .v-icon {
+  color: white !important;
+}

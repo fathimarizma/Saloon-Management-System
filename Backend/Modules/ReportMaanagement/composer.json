@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/reportmaanagement",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\ReportMaanagement\\": "app/",
+            "Modules\\ReportMaanagement\\Database\\Factories\\": "database/factories/",
+            "Modules\\ReportMaanagement\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\ReportMaanagement\\Tests\\": "tests/"
+        }
+    }
+}

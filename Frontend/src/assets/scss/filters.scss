@@ -1,0 +1,54 @@
+/* Filters wrapper - filters section layout & style */
+.filters {
+  display: flex;
+  gap: 2px;
+  flex-wrap: wrap;
+
+  /* Search input styling inside filters */
+  .search-input {
+    min-width: 180px;
+    max-width: 200px;
+    flex: 1;
+
+    /* Input / select wrapper style */
+    ::v-deep(.v-input__control) {
+      min-height: 20px; /* safe height for Vuetify */
+      background: #fff;
+      border-radius: 8px;
+      padding: 0 4px; /* compact padding */
+      box-shadow: 0 1px 3px rgba(172, 23, 84, 0.08);
+      transition:
+        box-shadow 0.2s,
+        border 0.2s;
+    }
+
+    /* Label style */
+    ::v-deep(.v-field__label) {
+      font-size: 8px;
+      font-weight: 600;
+      color: #ac1754;
+      line-height: 12px;
+    }
+
+    /* Input text inside text-field */
+    ::v-deep(input) {
+      font-size: 10px;
+      line-height: 10px;
+      padding: 0 4px;
+    }
+
+    /* Select slot style */
+    ::v-deep(.v-select__slot) {
+      min-height: 20px;
+      line-height: 10px;
+      padding: 0 4px;
+    }
+
+    /* Hover & focus effect for input */
+    ::v-deep(.v-input:hover),
+    ::v-deep(.v-input:focus-within) {
+      box-shadow: 0 3px 6px rgba(172, 23, 84, 0.15);
+     // border: 1px solid #e53888;
+    }
+  }
+}

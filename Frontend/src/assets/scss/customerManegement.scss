@@ -1,0 +1,30 @@
+/* Customer table card */
+.customer-card {
+  border-radius: 10px;
+}
+
+/* Data table styling */
+.customer-table {
+  .v-data-table__td {
+    vertical-align: middle;
+  }
+}
+
+/* Common cell text */
+.cell-text {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Action buttons wrapper */
+.action-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Action button styling */
+.action-btn {
+  text-transform: capitalize;
+  min-width: 80px;
+}

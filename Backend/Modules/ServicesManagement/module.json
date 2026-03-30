@@ -1,0 +1,11 @@
+{
+    "name": "ServicesManagement",
+    "alias": "servicesmanagement",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\ServicesManagement\\app\\Providers\\ServicesManagementServiceProvider"
+    ],
+    "files": []
+}

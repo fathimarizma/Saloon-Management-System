@@ -1,0 +1,106 @@
+/*TABLE */
+
+/* Table container with horizontal scroll for overflow */
+.table-container {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+/* Custom table overall style */
+.custom-table {
+  width: 100%;
+  table-layout: fixed;
+  font-family: "Roboto", sans-serif;
+
+  /* Table header styling */
+  thead th {
+    font-size: 15px;
+    font-weight: 600;
+    color: #ac1754;
+    padding: 6px 12px;
+    text-align: left;
+    background-color: #f8dcef;
+  }
+
+  /* Table body cells styling */
+  tbody td {
+    font-size: 13px;
+    font-weight: 500;
+    color: #000;
+    padding: 6px 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* Row hover effect */
+  tbody tr:hover {
+    background: linear-gradient(90deg, #fdb4cb, #fde4ec);
+    transition: 0.25s ease;
+    cursor: pointer;
+  }
+
+  /* Row height */
+  tbody tr {
+    height: 45px !important;
+  }
+}
+
+/* Action buttons container inside table */
+.action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Edit button styling */
+.edit_button {
+  height: 36px !important;
+  background: rgba(33, 150, 243, 0.12) !important;
+  color: #2196f3 !important;
+}
+
+.edit_button:hover {
+  background: linear-gradient(135deg, #2196f3, #64b5f6) !important;
+  color: white !important;
+  transform: translateY(-2px);
+}
+
+/* Delete button styling */
+.delete_button {
+  height: 36px !important;
+  background: rgba(244, 67, 54, 0.12) !important;
+  color: #f44336 !important;
+}
+
+.delete_button:hover {
+  background: linear-gradient(135deg, #f44336, #ef5350) !important;
+  color: white !important;
+  transform: translateY(-2px);
+}
+
+/* Status chips styling */
+.status-active {
+  background: rgba(76, 175, 80, 0.12) !important;
+  color: #4caf50 !important;
+  font-weight: 600;
+}
+
+.status-inactive {
+  background: rgba(158, 158, 158, 0.15) !important;
+  color: #757575 !important;
+  font-weight: 600;
+}
+
+/* Status chips hover effect */
+.status-active:hover {
+  background: linear-gradient(135deg, #4caf50, #81c784) !important;
+  color: white !important;
+  transform: translateY(-2px);
+}
+
+.status-inactive:hover {
+  background: linear-gradient(135deg, #757575, #bdbdbd) !important;
+  color: white !important;
+  transform: translateY(-2px);
+}

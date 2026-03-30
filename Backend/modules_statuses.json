@@ -1,0 +1,10 @@
+{
+    "CustomerManagement": true,
+    "EmployeeManagement": true,
+    "ServicesManagement": true,
+    "AppointmentManagement": true,
+    "WorkSchedulingManagement": true,
+    "PaymentManagement": true,
+    "ReportMaanagement": true,
+    "PaymentManagement": true
+}
